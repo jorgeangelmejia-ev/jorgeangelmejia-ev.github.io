@@ -1,4 +1,4 @@
-import html, json, os, shutil, sys
+import html, json, os, re, shutil, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from articles import ARTICLES, LISTINGS
 
@@ -13,6 +13,12 @@ ADDR = "LT B88, Itzama, Aldea Zamá Manzana 26, 77760 Tulum, Q.R., Mexico"
 SECTIONS = ["Market Intelligence", "Global Capital", "Buying Well", "Tulum",
             "Wellness Real Estate", "Branded Residences", "For Sellers"]
 e = html.escape
+HERE = os.path.dirname(os.path.abspath(__file__))
+
+def form(source, placement):
+    """Contact-form link tagged with the page and spot that sent the visitor.
+    JotForm fills hidden fields named 'source' and 'placement' from these parameters."""
+    return f"{FORM}?source={source}&amp;placement={placement}"
 
 CSS = """
 :root{--black:#303030;--red:#E60000;--g3:#666;--g5:#999;--g7:#ccc;--beige:#F8F5F0;--beige1:#E2D9D0}
@@ -118,7 +124,7 @@ def md(body):
             out.append(f"<p>{e(block)}</p>")
     return "\n".join(out)
 
-def head(title, desc, url, extra_ld=None, prefix=""):
+def head(title, desc, url, extra_ld=None, prefix="", source="site"):
     ld = extra_ld or []
     lds = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld)
     return f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
@@ -129,16 +135,17 @@ def head(title, desc, url, extra_ld=None, prefix=""):
 <meta name="twitter:card" content="summary">
 <link rel="stylesheet" href="{prefix}styles.css">{lds}</head><body>
 <header class="site"><div class="wrap"><a class="brand" href="{prefix}index.html"><b>{NAME}</b><span>{ROLE}</span></a>
-<nav class="top"><a href="{prefix}index.html#insights">Insights</a><a href="{prefix}index.html#about">About</a><a href="{prefix}index.html#properties">Properties</a><a href="{FORM}" target="_blank" rel="noopener">Contact</a></nav></div></header>"""
+<nav class="top"><a href="{prefix}index.html#insights">Insights</a><a href="{prefix}index.html#about">About</a><a href="{prefix}index.html#properties">Properties</a><a href="{form(source,'nav')}" target="_blank" rel="noopener">Contact</a></nav></div></header>"""
 
-def cta(title="Find your place in Tulum"):
+def cta(title="Find your place in Tulum", source="site"):
     return f"""<section class="cta"><h2>{e(title)}</h2>
 <p>Tell me what you are looking for and I will come back with a considered answer, not a list of listings.</p>
-<a class="btn" href="{FORM}" target="_blank" rel="noopener">Start the conversation</a><a class="btn-outline" href="{WA}" target="_blank" rel="noopener">WhatsApp</a></section>"""
+<a class="btn" href="{form(source,'cta')}" target="_blank" rel="noopener">Start the conversation</a><a class="btn-outline" href="{WA}" target="_blank" rel="noopener">WhatsApp</a></section>"""
 
-FOOT = f"""<footer class="site"><div class="wrap"><div><b>{NAME}</b> · {ROLE}<br>{ADDR}<br>
+def foot(source="site"):
+    return f"""<footer class="site"><div class="wrap"><div><b>{NAME}</b> · {ROLE}<br>{ADDR}<br>
 Each Engel &amp; Völkers shop is independently owned and operated. Content is market commentary for general information and is not legal, tax or financial advice. Figures are cited from public sources as of publication and may change.</div>
-<div><a href="{LI}" target="_blank" rel="noopener">LinkedIn</a><br><a href="{WA}" target="_blank" rel="noopener">WhatsApp</a><br><a href="{FORM}" target="_blank" rel="noopener">Contact form</a></div></div></footer></body></html>"""
+<div><a href="{LI}" target="_blank" rel="noopener">LinkedIn</a><br><a href="{WA}" target="_blank" rel="noopener">WhatsApp</a><br><a href="{form(source,'footer')}" target="_blank" rel="noopener">Contact form</a></div></div></footer></body></html>"""
 
 PERSON = {"@context":"https://schema.org","@type":"RealEstateAgent","name":NAME,"jobTitle":"Sales Manager",
   "worksFor":{"@type":"Organization","name":"Engel & Völkers Tulum"},"url":BASE+"/","sameAs":[LI],
@@ -158,16 +165,17 @@ def build_properties():
         co=f'<p class="note">{e(l["co"])}, Engel &amp; Völkers Tulum.</p>' if l.get("co") else ""
         others="".join(f'<a class="pcard" href="{p}properties/{o["slug"]}/index.html"><img src="{p}img/{o["slug"]}-1.jpg" alt="{e(o["name"])}" loading="lazy"><p class="kicker" style="margin:0">{e(o["place"])}</p><h3>{e(o["name"])}</h3><p class="price">{e(o["price"])}</p></a>' for o in [x for x in LISTINGS if x is not l][:3])
         desc=f"{l['name']} in {l['place']}: {l['tagline'].lower()}. {l['price']}. Presented by {NAME}, Engel & Völkers Tulum."
-        page=head(f"{l['name']} · {l['place']} · {l['price']} | Engel & Völkers Tulum", desc, url, ld, p)+f"""
+        src=f"property-{l['slug']}"
+        page=head(f"{l['name']} · {l['place']} · {l['price']} | Engel & Völkers Tulum", desc, url, ld, p, src)+f"""
 <main><div class="wrap" style="padding-top:40px"><p class="kicker">{e(l['place'])}</p><h1 style="font-size:40px;margin-bottom:8px">{e(l['name'])}</h1>
 <p style="color:#666;margin:0 0 28px">{e(l['tagline'])}</p>
 <div class="gallery"><img class="main" src="{imgs[0]}" alt="{e(l['name'])}"><img class="sub" src="{imgs[1]}" alt="{e(l['name'])} interior" loading="lazy"><img class="sub" src="{imgs[2]}" alt="{e(l['name'])} detail" loading="lazy"></div></div>
 <div class="narrow"><div class="specs">{specs}</div><p>{e(l['text'])}</p><h2 style="font-size:25px;margin:32px 0 12px">Highlights</h2><ul>{feats}</ul>
 <img src="{imgs[3]}" alt="{e(l['name'])}" loading="lazy" style="width:100%;margin:24px 0">
-<p><a class="btn" href="{FORM}" target="_blank" rel="noopener">Request the brochure and a private viewing</a></p>{co}
+<p><a class="btn" href="{form(src,'brochure')}" target="_blank" rel="noopener">Request the brochure and a private viewing</a></p>{co}
 <p class="note">Information deemed reliable but not guaranteed. Price and availability subject to change without notice. Prices in Mexican pesos are subject to the exchange rate agreed at signing. Measurements are approximate and must be verified against the relevant documentation.</p></div>
 <section class="block"><div class="wrap"><div class="sec-title"><p class="kicker">Also available</p><h2>More residences</h2></div><div class="pgrid">{others}</div></div></section>
-{cta('Find your place in Tulum')}</main>"""+FOOT
+{cta('Find your place in Tulum', src)}</main>"""+foot(src)
         d=os.path.join(OUT,"properties",l["slug"]); os.makedirs(d)
         open(os.path.join(d,"index.html"),"w").write(page)
 
@@ -197,11 +205,12 @@ def build():
         if faq:
             faq_html = '<div class="faq"><h2>Frequently asked</h2><dl>' + "".join(f"<dt>{e(q)}</dt><dd>{e(ans)}</dd>" for q,ans in faq) + "</dl></div>"
         series = f' · {e(a["series"])}' if a.get("series") else ""
-        page = head(f'{a["title"]} | {NAME}, Engel & Völkers Tulum', a["desc"], url, ld, p) + f"""
+        src = f"article-{a['slug']}"
+        page = head(f'{a["title"]} | {NAME}, Engel & Völkers Tulum', a["desc"], url, ld, p, src) + f"""
 <main><article class="narrow"><p class="kicker">{e(a['section'])}{series}</p><h1>{e(a['title'])}</h1>
 <p class="meta">By {NAME} · {a['date']}</p>{md(a['body'])}{a.get('cta_extra','')}{faq_html}
 <div class="author"><div><b>{NAME}</b><p>Sales Manager at Engel &amp; Völkers Tulum. Advising international buyers and sellers in Tulum and the Riviera Maya, in English and Spanish, after nearly 20 years living in Tulum.</p></div></div>
-{nav}</article>{cta(a.get('cta_title','Find your place in Tulum'))}</main>""" + FOOT
+{nav}</article>{cta(a.get('cta_title','Find your place in Tulum'), src)}</main>""" + foot(src)
         d = os.path.join(OUT, "insights", a["slug"]); os.makedirs(d)
         open(os.path.join(d, "index.html"), "w").write(page)
     # home
@@ -218,29 +227,37 @@ def build():
     grid = "".join(cards)
     lst = "".join(f'<a class="pcard" href="properties/{l["slug"]}/index.html"><img src="img/{l["slug"]}-1.jpg" alt="{e(l["name"])}, {e(l["place"])}" loading="lazy"><p class="kicker" style="margin:0">{e(l["place"])}</p><h3>{e(l["name"])}</h3><p class="price">{e(l["price"])}</p></a>' for l in LISTINGS)
     build_properties()
-    desc = "Jorge Ángel Mejía, Sales Manager at Engel & Völkers Tulum: market intelligence, branded residences and advisory for buying and selling real estate in Tulum and the Riviera Maya."
-    home = head(f"{NAME} | Tulum & Riviera Maya Real Estate Advisor · Engel & Völkers", desc, BASE+"/", [PERSON], "") + f"""
-<main><section class="hero-img" style="background-image:url('img/villa-hunab-ku-1.jpg')" role="img" aria-label="Villa Hunab Ku courtyard, Aldea Zamá, Tulum"><div class="box"><p class="kicker">Tulum · Riviera Maya · Engel &amp; Völkers</p>
-<h1>Real estate decisions in Tulum, made with evidence</h1>
-<p class="lead">Market intelligence, branded residences and considered advice for international buyers and sellers, from someone who has lived in Tulum for nearly 20 years.</p>
-<a class="btn" href="index.html#properties">View properties</a> <a class="btn-outline" href="{FORM}" target="_blank" rel="noopener" style="margin-left:6px">Find your place</a></div></section>
-<div class="redline"></div>
-<section class="block" id="insights"><div class="wrap"><div class="sec-title"><p class="kicker">Insights</p><h2>Read in order: from the market to the decision</h2></div>
-<div class="grid">{grid}</div></div></section>
-<section class="block" id="about" style="background:#F8F5F0"><div class="wrap about">
-<div><p class="kicker">About</p><h2 style="font-size:32px;margin-bottom:18px">{NAME}</h2>
-<p>Active in leisure and hospitality real estate since 2002, with consulting experience in the United States, Canada, Southeast Asia, Ireland, Uruguay and Mexico. I left Mexico City for Tulum almost 20 years ago, after a career in hospitality, leisure and marketing.</p>
-<p>Today I lead sales at Engel &amp; Völkers Tulum, working with international buyers, sellers and family offices on residences, branded residences and investment property across the Riviera Maya.</p></div>
-<div class="vline"></div>
-<ul class="facts"><li><span>Focus</span>Tulum, Riviera Maya, Cancún</li><li><span>Specialties</span>Branded residences · Market analysis · CMAs</li><li><span>Languages</span>English · Español</li><li><span>Office</span>{ADDR}</li></ul></div></section>
-<section class="block" id="properties"><div class="wrap"><div class="sec-title"><p class="kicker">Properties</p><h2>Selected residences in Tulum</h2></div><div class="pgrid">{lst}</div>
-<p style="text-align:center;margin-top:36px"><a class="btn-outline" href="{FORM}" target="_blank" rel="noopener">Ask about off-market opportunities</a></p></div></section>
-{cta()}</main>""" + FOOT
+    # Homepage text, metadata and schema live in templates/home.html (edit them there).
+    home = open(os.path.join(HERE, "templates", "home.html")).read()
+    home = home.replace("[[CARDS]]", grid).replace("[[PCARDS]]", lst)
+    home = re.sub(r"\[\[FORM:(\w+)\]\]", lambda m: form("home", m.group(1)), home)
     open(os.path.join(OUT, "index.html"), "w").write(home)
     open(os.path.join(OUT, "styles.css"), "w").write(CSS)
     open(os.path.join(OUT, ".nojekyll"), "w").write("")
-    open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nDisallow: /email/\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
-    urls = [BASE+"/"] + [f"{BASE}/insights/{a['slug']}/" for a in ordered] + [f"{BASE}/properties/{l['slug']}/" for l in LISTINGS]
+    # Hand-maintained files (Spanish page, robots.txt with AI-crawler rules) are copied from static/.
+    static = os.path.join(HERE, "static")
+    for root, _, files in os.walk(static):
+        for f in files:
+            rel = os.path.relpath(os.path.join(root, f), static)
+            os.makedirs(os.path.dirname(os.path.join(OUT, rel)), exist_ok=True)
+            txt = open(os.path.join(root, f)).read()
+            if rel.endswith(".html"):
+                tag = rel.split(os.sep)[0] if os.sep in rel else "static"
+                txt = txt.replace(FORM, form(tag, "page"))
+            open(os.path.join(OUT, rel), "w").write(txt)
+    # llms.txt: header and notes in templates/llms.txt; article and property lists generated.
+    llms = open(os.path.join(HERE, "templates", "llms.txt")).read()
+    ins = "".join(f"- [{a['title']}]({BASE}/insights/{a['slug']}/)\n" for a in sorted(ordered, key=lambda a: a["slug"]))
+    props = "".join(f"- {BASE}/properties/{l['slug']}/\n" for l in sorted(LISTINGS, key=lambda l: l["slug"]))
+    open(os.path.join(OUT, "llms.txt"), "w").write(llms.replace("[[INSIGHTS]]\n", ins).replace("[[PROPERTIES]]\n", props))
+    # editorial-index.json: owner and external items in editorial_meta.json; articles generated.
+    meta = json.load(open(os.path.join(HERE, "editorial_meta.json")))
+    idx = {"schema_version": meta["schema_version"], "generated_at": max(a["date"] for a in ordered), "owner": meta["owner"],
+           "articles": [{"title": a["title"], "topic": a["section"], "summary": a["desc"], "published_at": a["date"],
+                         "url": f"{BASE}/insights/{a['slug']}/", "source": "website", "author": NAME, "language": "en"} for a in ordered]}
+    idx.update({k: v for k, v in meta.items() if k not in idx})
+    open(os.path.join(OUT, "editorial-index.json"), "w").write(json.dumps(idx, ensure_ascii=False, indent=2) + "\n")
+    urls = [BASE+"/"] + [f"{BASE}/insights/{a['slug']}/" for a in ordered] + [f"{BASE}/properties/{l['slug']}/" for l in LISTINGS] + [f"{BASE}/es/"]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{u}</loc></url>" for u in urls) + "</urlset>\n"
     open(os.path.join(OUT, "sitemap.xml"), "w").write(sm)
     print(len(ordered), "articles built in", OUT)

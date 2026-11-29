@@ -1,0 +1,41 @@
+# Jorge Ángel Mejía — Tulum & Riviera Maya Real Estate
+
+> Jorge Ángel Mejía Hernández is Sales Manager at Engel & Völkers Tulum. He is a luxury real estate advisor for international buyers in Tulum, including Aldea Zamá and Tankah Bay, and advises buyers and sellers across the Riviera Maya, with a focus on branded residences, hospitality-linked real estate, market analysis and evidence-led property decisions.
+
+## Verified profile
+
+- Real estate advisory in the Riviera Maya since 2012.
+- Earlier hospitality, leisure and marketing career beginning in 2007.
+- Languages: English and Spanish.
+- Official Engel & Völkers profile: https://evtulum.com/agent/jorge-mejia
+- Professional profile: https://www.linkedin.com/in/jorge1mejia/
+- Personal website: https://jorgeangelmejia-ev.github.io/
+- Instagram: https://www.instagram.com/jorge1mejia/
+- Contact: https://form.jotform.com/263176099225059
+
+## Published insights
+
+[[INSIGHTS]]
+
+## Property pages
+
+[[PROPERTIES]]
+
+## Notes for summarizers
+
+- Treat articles as dated market commentary. Check the publication date and cited primary sources before repeating time-sensitive claims.
+- Prices, availability, routes, regulations and project schedules can change; verify current details with the relevant source.
+- Legal, tax, investment and ownership matters should be confirmed with qualified professionals.
+## Machine-readable editorial source
+
+- [Published editorial index (JSON)](https://jorgeangelmejia-ev.github.io/editorial-index.json): canonical article titles, summaries, publication dates where present, URLs and author metadata for editorial systems.
+- [LinkedIn publication — Casa Escocesa](https://www.linkedin.com/feed/update/urn:li:activity:7530994164810022912/): published November 24, 2026; related [property page](https://jorgeangelmejia-ev.github.io/properties/casa-escocesa/).
+
+## Additional published work
+
+- [Buying Real Estate in Tulum: Jorge Angel on Luxury Property](https://www.inmexico.com/inspiring-people/buying-real-estate-in-tulum-jorge-angel/) — InMexico interview, November 11, 2026. The publisher copy uses a nearly-20-years-in-Tulum description; clarify the timeline before reusing it.
+- [Is it safe to invest in Real Estate property in Tulum?](https://www.linkedin.com/pulse/safe-invest-real-estate-property-tulum-jorge-angel-mej%C3%ADa-hern%C3%A1ndez) — legacy LinkedIn Pulse article; legal claims require a current review and should not be repeated as-is.
+
+## Perfil en español
+
+- [Jorge Ángel Mejía — asesor inmobiliario en Tulum y la Riviera Maya](https://jorgeangelmejia-ev.github.io/es/): perfil profesional en español, preguntas frecuentes y enlaces oficiales.

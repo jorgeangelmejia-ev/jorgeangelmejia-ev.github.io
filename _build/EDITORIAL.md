@@ -33,6 +33,19 @@ Log format: date · slug · audience · pillar (N/E/X/U/S).
 - English. Slugs: lowercase-hyphenated, include the place keyword.
 - Do not repeat a topic already in ARTICLES; check titles first.
 
+## Where to edit what (the build regenerates everything else)
+- Articles and listings: `_build/articles.py`.
+- Homepage text, metadata, schema and buyer FAQ: `_build/templates/home.html` (`[[CARDS]]`, `[[PCARDS]]` and `[[FORM:placement]]` are filled by the build).
+- llms.txt header, profile and notes: `_build/templates/llms.txt` (article and property lists are generated).
+- editorial-index.json owner, LinkedIn publications and external articles: `_build/editorial_meta.json` (the article list is generated).
+- Spanish page and robots.txt: `_build/static/` (copied as-is; contact links get tagged).
+- Never edit the published files at the repo root directly: `sh _build/deploy.sh` overwrites them.
+
+## Lead attribution
+- Every contact-form link carries `?source=<page>&placement=<spot>`: source is `home`, `es`, `article-<slug>` or `property-<slug>`; placement is nav, hero, cta, footer, brochure, offmarket or page.
+- LinkedIn links use source `linkedin-<slug>` for the form and `?utm_source=linkedin&utm_medium=social&utm_campaign=<slug>` for the article URL.
+- JotForm needs hidden fields named `source` and `placement` to record these.
+
 ## Log
 (Scheduled runs append one line per article: date · slug · audience · pillar · NEXUS-5 letter.)
 - 2026-11-16 · minneapolis-to-tulum-flights-second-home · Minneapolis · X (Buying well)
