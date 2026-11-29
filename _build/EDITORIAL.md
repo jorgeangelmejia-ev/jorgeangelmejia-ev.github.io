@@ -51,3 +51,4 @@ Log format: date · slug · audience · pillar (N/E/X/U/S).
 - 2026-11-16 · minneapolis-to-tulum-flights-second-home · Minneapolis · X (Buying well)
 - 2026-11-22 · chicago-buyers-tulum-neighbourhood-guide · Chicago · N (Neighbourhood guide)
 - 2026-11-29 · canadian-buyers-tulum-direct-flights-2026 · Canadians · E (Market intelligence)
+- 2026-11-29 · tulum-real-estate-economy-marketing-sales · Cayman-based North Americans · S (Market intelligence)

@@ -488,6 +488,70 @@ faq=[("Is there a direct flight from Toronto to Tulum?","Yes, in winter 2026–2
      ("Can Canadians own property in Tulum?","Yes. Because Tulum is within 50 km of the coast, foreigners hold property through a bank trust (fideicomiso) for up to 50 years, according to Mexico's consulate in Toronto. Confirm terms with a Mexican notary."),
      ("Do Canadians have to report a Tulum vacation home to the CRA?","Per the CRA, a vacation property used primarily for personal use is not reported on Form T1135, but a property rented for profit most of the year can be reportable above C$100,000 in cost. Confirm with your tax advisor.")]),
 
+dict(slug="tulum-real-estate-economy-marketing-sales", section="Market Intelligence", date="2026-11-29",
+title="How Should You Read the Tulum Real Estate Market in 2026? Economy, Marketing and Sales as One System",
+desc="Economy, marketing and sales are one system. How Tulum's 2023–2025 correction exposed the gap, and how buyers can read the market before committing capital.",
+series="One Machine, Three Names",
+cta_title="Request a segment-level market brief",
+body="""Read it as one system, not three. The economy sets the terms of the trade, marketing frames how the trade is perceived, and sales confirms one buyer's decision. In Tulum, treating those as separate things is what made the last cycle so expensive: AMPI Tulum reports that condominium prices fell 47.6% between 2023 and 2025.
+
+That figure is not an argument against Tulum. It is an argument for reading the market in the right order: economy first, story second, deal last.
+
+## What is the economy saying about Tulum right now?
+
+The economy decides how much attention a place can attract, and at what price. Tulum's signals point in two directions at once.
+
+- Population: the municipality counted 46,721 residents in INEGI's 2020 census, up 65.3% from 2010, according to the Ministry of Economy's DataMéxico.
+- Air access: passenger traffic at Tulum International Airport (TQO) fell 33.2% in the first half of 2026, and international traffic fell 40.8%, according to AFAC figures reported by Riviera Maya News.
+- Supply: MonadLuxury counted 3,843 properties for sale in November 2026, an estimated 12.4 months of supply or more, as cited by TheLatinvestor.
+- Prices: Quintana Roo's housing index rose 11.5% in the second quarter of 2026 per Sociedad Hipotecaria Federal, but that index tracks mortgage-financed appraisals, not the dollar cash condo sales that dominate Tulum.
+
+The reading is consistent: generic, oversupplied product is repricing, while scarce, finished, legally clean assets are holding better. That split is an economic fact before it is a marketing message.
+
+## What role does marketing play, and where did it go wrong?
+
+Marketing turns what the economy makes possible into desire for one place, one segment, one advisor. Done honestly, it is the economy explained. Done badly, it is the economy edited.
+
+During the run-up, much of the market's story was jungle luxury plus near-certain rental yield. One gap shows the cost. An analysis by Luxury Mexico, cited by The Tulum Times, puts realistic annual occupancy for one-bedroom rentals at 45–60%, against the 75–85% common in sales materials.
+
+> The question is not whether a story is attractive. It is whether the numbers would still support the purchase without it.
+
+## What should a sales conversation sound like in a corrected market?
+
+Sales is where the economy and the story meet one person's criteria. In 2026, a good sales conversation sounds more like diligence than a pitch:
+
+- Your real criteria, in your order: title security, lifestyle, rental income, legacy, exit.
+- The asset against the economy: which of the two markets this property sits in, and what comparable resales actually close at.
+- The story against the numbers: occupancy, fees, maintenance and resale liquidity at realistic levels.
+- The decision: a deadline that reflects the market, not invented urgency.
+
+## Why are economy, marketing and sales taught as three separate things?
+
+Nobody designed the confusion. It comes from how incentives and institutions are organised. This is my interpretation of observable structures, not a claim of coordinated intent.
+
+Companies pay marketing on reach, sales on closings and analysts on forecasts, so nobody is paid for the whole truth from macro trend to signature. Schools teach the three in separate departments. Media delivers the economy as news, marketing as content and sales as a conversation. And the presale model separates time itself: the story is sold today, the economics are delivered years later, and the commission is paid in between.
+
+The cost lands on the buyer, who evaluates each piece in isolation. That buyer trusts a statistic without asking what it measures, believes a narrative without testing it, and accepts a deadline without asking whether the market supports it.
+
+## What does this mean if you live and work in the Cayman Islands?
+
+If you are a North American professional based in Grand Cayman, you already know how island property is presented: the view, the lifestyle and the scarcity story. Apply the same scepticism to Tulum, and the same appreciation for what is genuinely scarce. On this coast, that means titled beachfront, completed homes and clean documentation, not another off-plan studio.
+
+Casa Escocesa at Tankah Bay is one example of that category: a four-bedroom beach estate on titled land with 20 metres of Caribbean frontage, listed at USD 2,195,000. Whatever you consider, confirm title and trust terms with a Mexican notary and tax treatment with your own advisor.
+
+## Three questions to ask any advisor in Tulum
+
+- What does the economy say about this exact segment, not the city as a whole?
+- Which part of the story do the numbers actually support?
+- Would this purchase still make sense without the story?
+
+If you would like those questions answered for a specific neighbourhood or property, send me a note through the form on this site.""",
+cta_extra='<h2>Sources</h2><ul><li><a href="https://www.rivieramayanews.mx/tulum-airport-passenger-traffic-falls-33-in-first-half-of-2026/">Riviera Maya News: Tulum airport traffic falls 33% in the first half of 2026 (AFAC data)</a></li><li><a href="https://thelatinvestor.com/blogs/news/tulum-condo-prices-falling">TheLatinvestor: AMPI Tulum condominium price decline, 2023–2025</a></li><li><a href="https://thelatinvestor.com/blogs/news/tulum-prices-dropped">TheLatinvestor: MonadLuxury listings and months of supply, November 2026</a></li><li><a href="https://tulumtimes.com/tulum-property-market-zoning-boom">The Tulum Times: SHF housing index and rental occupancy analysis</a></li><li><a href="https://www.economia.gob.mx/datamexico/en/profile/geo/tulum">DataMéxico, Secretaría de Economía: Tulum population (INEGI 2020)</a></li></ul><h2>Related reading</h2><ul><li><a href="../market-reset-without-central-actor/index.html">How a Market Reset Can Happen Without a Central Actor</a></li><li><a href="../distressed-or-impaired/index.html">Distressed or Impaired? Where the Real Opportunity Is</a></li><li><a href="../tulum-q3-2026-intelligence-report/index.html">Tulum Q3 2026: What the Numbers Actually Say</a></li><li><a href="../../properties/casa-escocesa/index.html">Casa Escocesa, Tankah Bay</a></li></ul>',
+faq=[("Is Tulum real estate still a good investment in 2026?","It depends on the segment. Generic, oversupplied condos are repricing, while scarce, finished and legally clean assets are holding better. Evaluate the specific asset and its comparable resales, not the city as a whole. This is market commentary, not investment advice."),
+     ("How much did Tulum condo prices fall?","AMPI Tulum reports that condominium prices in Tulum fell 47.6% between 2023 and 2025, as cited by TheLatinvestor."),
+     ("What is the difference between marketing and sales in real estate?","Marketing shapes demand for a place or segment, one-to-many, before any conversation. Sales turns that demand into one buyer's decision, one-to-one. Both depend on the underlying economy: supply, access, capital and prices."),
+     ("Why is Tulum airport traffic down in 2026?","Tulum International Airport handled 471,500 passengers in the first half of 2026, down 33.2% year on year, as international routes were cut, according to AFAC data reported by Riviera Maya News. Seasonal Canadian service resumed for winter 2026–27.")]),
+
 ]
 
 LISTINGS = [
