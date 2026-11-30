@@ -80,6 +80,12 @@
       "slug": "villa-toh-4",
       "status": "pending",
       "reason": "PDF is 15.6 MB (over 10 MB limit); needs a lighter PDF or JPG photos"
+    },
+    "1x2KWVIsM1gbvoSg9otOmqtISKEuCgv5B": {
+      "title": "Brochure BUNGALOS VILLAGE SL Español.pdf",
+      "slug": "bungalos-village",
+      "status": "published",
+      "note": "Text from English version 1Lp5iUgsaK2dI49B4wX3eUMNzVVm-FF1i (outside folder); photos from this PDF"
     }
   }
 }
