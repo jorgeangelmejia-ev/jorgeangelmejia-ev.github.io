@@ -152,6 +152,12 @@ PERSON = {"@context":"https://schema.org","@type":"RealEstateAgent","name":NAME,
   "address":{"@type":"PostalAddress","streetAddress":"LT B88, Itzama, Aldea Zamá Manzana 26","addressLocality":"Tulum","addressRegion":"Quintana Roo","postalCode":"77760","addressCountry":"MX"},
   "areaServed":["Tulum","Riviera Maya","Playa del Carmen","Cancún"],"knowsLanguage":["en","es"]}
 
+def price_validity(listing):
+    if not listing.get("price_valid_until"):
+        return ""
+    return f'<span class="note">Price valid through <time datetime="{e(listing["price_valid_until"])}">{e(listing["price_valid_label"])}</time>.</span>'
+
+
 def build_properties():
     for i,l in enumerate(LISTINGS):
         p="../../"; url=f"{BASE}/properties/{l['slug']}/"
@@ -160,6 +166,9 @@ def build_properties():
              "image":[f"{BASE}/img/{l['slug']}-{k}.jpg" for k in range(1,5)],
              "offers":{"@type":"Offer","price":l["price"].replace("USD","").replace(",","").strip(),"priceCurrency":"USD"},
              "contentLocation":{"@type":"Place","name":l["place"]},"provider":{"@type":"RealEstateAgent","name":NAME,"url":BASE+"/"}}]
+        validity=price_validity(l)
+        if validity:
+            ld[0]["offers"]["priceValidUntil"]=l["price_valid_until"]
         specs="".join(f"<div><span>{e(a)}</span><b>{e(b)}</b></div>" for a,b in l["specs"])+f"<div><span>Price</span><b>{e(l['price'])}</b></div>"
         feats="".join(f"<li>{e(f)}</li>" for f in l["feats"])
         co=f'<p class="note">{e(l["co"])}, Engel &amp; Völkers Tulum.</p>' if l.get("co") else ""
@@ -170,7 +179,7 @@ def build_properties():
 <main><div class="wrap" style="padding-top:40px"><p class="kicker">{e(l['place'])}</p><h1 style="font-size:40px;margin-bottom:8px">{e(l['name'])}</h1>
 <p style="color:#666;margin:0 0 28px">{e(l['tagline'])}</p>
 <div class="gallery"><img class="main" src="{imgs[0]}" alt="{e(l['name'])}"><img class="sub" src="{imgs[1]}" alt="{e(l['name'])} interior" loading="lazy"><img class="sub" src="{imgs[2]}" alt="{e(l['name'])} detail" loading="lazy"></div></div>
-<div class="narrow"><div class="specs">{specs}</div><p>{e(l['text'])}</p><h2 style="font-size:25px;margin:32px 0 12px">Highlights</h2><ul>{feats}</ul>
+<div class="narrow"><div class="specs">{specs}</div>{validity}<p>{e(l['text'])}</p><h2 style="font-size:25px;margin:32px 0 12px">Highlights</h2><ul>{feats}</ul>
 <img src="{imgs[3]}" alt="{e(l['name'])}" loading="lazy" style="width:100%;margin:24px 0">
 <p><a class="btn" href="{form(src,'brochure')}" target="_blank" rel="noopener">Request the brochure and a private viewing</a></p>{co}
 <p class="note">Information deemed reliable but not guaranteed. Price and availability subject to change without notice. Prices in Mexican pesos are subject to the exchange rate agreed at signing. Measurements are approximate and must be verified against the relevant documentation.</p></div>
@@ -225,7 +234,7 @@ def build():
             cs += f'<a class="card" href="insights/{a["slug"]}/index.html"><p class="kicker"><span class="num">{n:02d}</span> · {e(a["section"])}</p><h3>{e(a["title"])}</h3><p>{e(a["desc"])}</p></a>'
         cards.append(cs)
     grid = "".join(cards)
-    lst = "".join(f'<a class="pcard" href="properties/{l["slug"]}/index.html"><img src="img/{l["slug"]}-1.jpg" alt="{e(l["name"])}, {e(l["place"])}" loading="lazy"><p class="kicker" style="margin:0">{e(l["place"])}</p><h3>{e(l["name"])}</h3><p class="price">{e(l["price"])}</p></a>' for l in LISTINGS)
+    lst = "".join(f'<a class="pcard" href="properties/{l["slug"]}/index.html"><img src="img/{l["slug"]}-1.jpg" alt="{e(l["name"])}, {e(l["place"])}" loading="lazy"><p class="kicker" style="margin:0">{e(l["place"])}</p><h3>{e(l["name"])}</h3><p class="price">{e(l["price"])}</p>{price_validity(l)}</a>' for l in LISTINGS)
     build_properties()
     # Homepage text, metadata and schema live in templates/home.html (edit them there).
     home = open(os.path.join(HERE, "templates", "home.html")).read()

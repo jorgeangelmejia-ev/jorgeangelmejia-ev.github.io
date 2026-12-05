@@ -586,7 +586,7 @@ dict(slug="casa-mazuri", name="Casa Mazuri", place="La Veleta · Región 15, Tul
   specs=[("Bedrooms","4"),("Bathrooms","4"),("Construction","3,776 sq ft"),("Lot","3,767 sq ft")],
   text="Generous social areas open toward the pool and a hydrotherapy plunge, creating a natural flow between interiors and the jungle. Three king bedrooms plus a flexible bunk room accommodate up to ten guests, suited to a full-time residence, second home or luxury vacation property.",
   feats=["Private pool and hydrotherapy plunge pool","Rooftop terrace and lounge","Sleeps up to 10 guests","Air conditioning and fiber-optic internet","Layout balancing privacy and shared living"]),
-dict(slug="casa-mila", name="Casa Mila", place="Aldea Zamá Premium, Tulum", price="USD 649,000",
+dict(slug="casa-mila", name="Casa Mila", place="Aldea Zamá Premium, Tulum", price="USD 619,000", price_valid_until="2027-01-31", price_valid_label="January 31, 2027",
   tagline="Premium living in a gated Aldea Zamá setting",
   specs=[("Bedrooms","4"),("Bathrooms","4.5"),("Construction","327 m² · 3,520 sq ft"),("Lot","357 m² · 3,847 sq ft")],
   text="Generous living and dining spaces flow toward the terrace, tropical landscaping and private pool. An equipped kitchen, TV room, laundry, storage and private parking make it a home for long stays, combining the scale of a standalone residence with the connected lifestyle of Aldea Zamá.",
