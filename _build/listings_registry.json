@@ -86,6 +86,37 @@
       "slug": "bungalos-village",
       "status": "published",
       "note": "Text from English version 1Lp5iUgsaK2dI49B4wX3eUMNzVVm-FF1i (outside folder); photos from this PDF"
+    },
+    "1wpjAVJO1kFCNMXMJ0A43h2cWdOEK5JKQ": {
+      "title": "Encanto 204.pdf",
+      "slug": "encanto-204",
+      "status": "published",
+      "published_at": "2026-12-06",
+      "note": "In subfolder Encanto 204 (19XIe55TEH0vVIJmbdM76AOanF16uyB2y)"
+    },
+    "1LTCcPcwsOEgHoEis7-bk7kFxibvVtKuj": {
+      "title": "VIDEO-2026-12-03-13-54-18.mp4 (Encanto 204 folder)",
+      "slug": "encanto-204",
+      "status": "skipped",
+      "reason": "video file, not a brochure"
+    },
+    "19mZHe04QrQi0qhR7oagucMr7vB9GS-81": {
+      "title": "Brochure STUDIO NAIA Inglés.pdf",
+      "slug": "studio-naia",
+      "status": "pending",
+      "reason": "PDF is 27.3 MB (over 10 MB limit); needs a lighter PDF or JPG photos"
+    },
+    "1LDxTGmDuPs71mSGEqOJumHT_pLxEFtBc": {
+      "title": "VIVA_PLANO DE VENTAS_PB-Depto.07 (1).pdf (Paramar Viva 07 folder)",
+      "slug": "paramar-viva-07",
+      "status": "pending",
+      "reason": "Only a sales floor plan (no price, description or photos); needs an English brochure with photos"
+    },
+    "1Ia4I8mFCeIJP-PTDMsnqjE2kIerWhEVm": {
+      "title": "VIDEO-2026-12-02-18-39-26.mp4 (Paramar Viva 07 folder)",
+      "slug": "paramar-viva-07",
+      "status": "skipped",
+      "reason": "video file, not a brochure"
     }
   }
 }
