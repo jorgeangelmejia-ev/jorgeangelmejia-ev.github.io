@@ -552,6 +552,62 @@ faq=[("Is Tulum real estate still a good investment in 2026?","It depends on the
      ("What is the difference between marketing and sales in real estate?","Marketing shapes demand for a place or segment, one-to-many, before any conversation. Sales turns that demand into one buyer's decision, one-to-one. Both depend on the underlying economy: supply, access, capital and prices."),
      ("Why is Tulum airport traffic down in 2026?","Tulum International Airport handled 471,500 passengers in the first half of 2026, down 33.2% year on year, as international routes were cut, according to AFAC data reported by Riviera Maya News. Seasonal Canadian service resumed for winter 2026–27.")]),
 
+dict(slug="tulum-beachfront-buying-guide-ibiza-mykonos-miami-buyers", section="Buying Well", date="2026-12-07",
+title="Buying Beachfront in Tulum: What Should Ibiza, Mykonos and Miami Buyers Check First?",
+desc="Buying beachfront in Tulum? What Ibiza, Mykonos and Miami buyers should check first: the fideicomiso, the 20-metre federal zone and Jaguar Park rules.",
+body="""Check three things before you look at the view: how you will hold title, what happens to the first 20 metres of sand, and which rules govern the stretch of coast the house sits on. In Tulum, a foreign buyer holds beachfront through a bank trust (fideicomiso) or a Mexican company, the beach strip itself is federal land, and much of the Hotel Zone now sits beside or inside Parque del Jaguar. None of that is a reason not to buy. All of it should be priced in before you make an offer.
+
+If you already own, or have shopped, on Ibiza, Mykonos or Miami Beach, you know that a waterfront address is a legal object as much as a lifestyle one. Tulum is no different. The vocabulary is just Mexican.
+
+## How do foreigners hold beachfront title in Tulum?
+
+Mexico's Constitution bars foreigners from directly owning land within 50 km of the coast. According to Mexico's Ministry of Foreign Affairs (SRE), residential property in that restricted zone is held through a trust set up by a Mexican bank, with an SRE permit and a public deed. All of Tulum falls inside that zone.
+
+Article 13 of the Foreign Investment Law sets the trust's maximum term at 50 years, which can be extended at the beneficiary's request. In practice, you hold the rights to use, rent, sell and bequeath the property, while the bank holds title on your behalf. Buyers who plan to operate the property commercially sometimes use a Mexican company instead. Which route suits you depends on your use and your home-country tax position, so decide it with a Mexican notary and your own tax advisor before you sign anything.
+
+## Who owns the beach in front of the house?
+
+The nation does. Under Article 119 of Mexico's General Law of National Assets, the federal maritime-terrestrial zone (ZOFEMAT) is the 20-metre strip of firm, passable land next to the beach. You cannot own it. You can occupy and use it under a federal concession.
+
+Ibiza buyers will recognise the logic. Spain's Coastal Law keeps the shoreline in the public domain and, according to Spain's environment ministry (MITECO), adds a protection easement that is generally 100 metres inland, or 20 metres on land already urban before 1988. Mexico's rule is narrower, but the principle is the same: the sea frontage you pay for is partly a right of use, not ownership.
+
+> On this coast, the most valuable document is often not the deed. It is the concession for the sand in front of it.
+
+## What changed with Jaguar Park?
+
+Since 2024, the beach road south of the archaeological site has sat within or beside Parque del Jaguar, a federal reserve that brought the national park, the archaeological zone and several beaches under one management. Access fees and military checkpoints drew complaints from visitors and businesses through 2025.
+
+In July 2026, under the federal Tulum Renace plan, President Claudia Sheinbaum announced that entry to Parque del Jaguar would be free and that Tulum's historic beaches would remain free, as reported by El Heraldo de México and The Tulum Times. The archaeological zone, run by INAH, charges 80 pesos for Mexican visitors and 265 pesos for foreign visitors.
+
+For a homeowner, the lesson is less about the fee and more about governance. Access arrangements on this coast have changed twice in two years. Before buying in the Hotel Zone, confirm in writing how owners, staff, guests and deliveries reach the property today, and who decides if that changes.
+
+## What should a beachfront due-diligence file contain?
+
+Ask for these before you negotiate price, not after:
+
+- The title chain and the current public registry certificate, confirming there are no liens or disputes.
+- The SRE trust permit, or the company structure, and the cost of setting up and maintaining it each year.
+- The ZOFEMAT concession: who holds it, its term, what it allows, and whether annual federal fees are paid.
+- Construction licences and environmental authorisations for what has actually been built, not just for what was planned.
+- The land-use rules that apply to the lot today. According to El Congresista, Tulum's 2024 urban plan was cancelled and the 2006 plan remains in force while a new one is prepared.
+- Practical infrastructure: water source, power supply and backup, wastewater treatment and road access.
+
+## How does Tulum compare with Ibiza, Mykonos or Miami?
+
+I would not compare price per square metre directly. The products are different. What you can compare is the quality of the file. In mature markets, much of this work is done for you by the system. In Tulum, it is done by your notary, your lawyer and an advisor willing to say no to a property.
+
+The reward for that work is real. Titled, permitted beachfront with a clean concession is a limited category on this coast. Casa Carolina in Boca Paila, in the South Hotel Zone, is one example: five bedrooms with 21.78 metres of direct Caribbean frontage, listed at USD 5,995,000. Whatever you consider, apply the same file to it.
+
+## The bottom line
+
+Global buyers do well in Tulum when they buy the paperwork first and the sunset second. Start with the trust structure, then the 20-metre federal zone, then access and land use. If all three are clean, you are looking at one of the scarcer assets on the Mexican Caribbean. If one is not, the price should say so, or you should walk away.
+
+If you would like a beachfront shortlist with the due-diligence file already started, send me a note through the form on this site.""",
+faq=[("Can foreigners buy beachfront property in Tulum?","Yes. Because Tulum is within 50 km of the coast, foreigners hold residential property through a bank trust (fideicomiso) authorised by Mexico's Ministry of Foreign Affairs, or through a Mexican company. Confirm the structure with a Mexican notary and your tax advisor."),
+     ("How long does a fideicomiso last in Mexico?","Article 13 of Mexico's Foreign Investment Law sets a maximum term of 50 years, which can be extended at the request of the beneficiary."),
+     ("Can you own the beach in front of a Tulum house?","No. Under Article 119 of Mexico's General Law of National Assets, the 20-metre strip of land next to the beach (the ZOFEMAT) is federal. It can be used under a federal concession, which should be checked as part of due diligence."),
+     ("Is Jaguar Park free to enter?","In July 2026, under the Tulum Renace plan, the federal government announced free entry to Parque del Jaguar. The Tulum archaeological zone charges 80 pesos for Mexican visitors and 265 pesos for foreign visitors, according to El Heraldo de México.")]),
+
 ]
 
 LISTINGS = [

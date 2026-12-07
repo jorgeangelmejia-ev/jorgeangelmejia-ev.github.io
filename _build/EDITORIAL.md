@@ -52,3 +52,4 @@ Log format: date · slug · audience · pillar (N/E/X/U/S).
 - 2026-11-22 · chicago-buyers-tulum-neighbourhood-guide · Chicago · N (Neighbourhood guide)
 - 2026-11-29 · canadian-buyers-tulum-direct-flights-2026 · Canadians · E (Market intelligence)
 - 2026-11-29 · tulum-real-estate-economy-marketing-sales · Cayman-based North Americans · S (Market intelligence)
+- 2026-12-07 · tulum-beachfront-buying-guide-ibiza-mykonos-miami-buyers · Global lifestyle buyers · U (Buying well)
