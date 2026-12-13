@@ -608,6 +608,60 @@ faq=[("Can foreigners buy beachfront property in Tulum?","Yes. Because Tulum is 
      ("Can you own the beach in front of a Tulum house?","No. Under Article 119 of Mexico's General Law of National Assets, the 20-metre strip of land next to the beach (the ZOFEMAT) is federal. It can be used under a federal concession, which should be checked as part of due diligence."),
      ("Is Jaguar Park free to enter?","In July 2026, under the Tulum Renace plan, the federal government announced free entry to Parque del Jaguar. The Tulum archaeological zone charges 80 pesos for Mexican visitors and 265 pesos for foreign visitors, according to El Heraldo de México.")]),
 
+dict(slug="minneapolis-winter-wellness-home-tulum", section="Wellness Real Estate", date="2026-12-13",
+title="Wintering in Tulum from Minneapolis: What Makes a Second Home a Real Wellness Home?",
+desc="Planning a Tulum winter home from Minneapolis? The climate, daylight and flight facts, and how to tell a real wellness home from wellness marketing.",
+body="""A Tulum winter home can give a Minneapolis family something the Twin Cities cannot in January: warmth, about two more hours of daylight and a short trip via a daily nonstop to Cancún. Whether it works as a wellness home, though, depends less on the word "wellness" in the brochure and more on how the house is built, where it sits and how easily you can use it. Climate is the reason to look. The building is the reason to buy.
+
+## What does a Minneapolis January actually trade for?
+
+The comparison is stark, and it is the first thing Twin Cities buyers raise with me.
+
+- Temperature. Based on 1991–2020 records for Minneapolis–St. Paul International Airport, the average January high is about 24°F and the average low about 8°F. In Tulum, WeatherSpark's climate averages put the January high at about 83°F and the low at about 62°F, with the sea near 80°F.
+- Daylight. MSP sees about 8 hours 50 minutes of daylight on the winter solstice, according to the Old Farmer's Almanac figures reported by WCCO. Tulum's shortest day is about 10 hours 55 minutes.
+- Season. Tulum's drier season runs roughly from early November to late May, according to WeatherSpark, which overlaps almost exactly with a Minnesota winter.
+
+I am not a clinician, and I will not tell you what sunlight does for your health. What I can tell you is that light, warmth and time outdoors are the reasons most northern buyers give me for wanting a second home here, and those are things a property can either support or waste.
+
+## Is "wellness real estate" a real category or a sales label?
+
+It is a real and fast-growing category. According to the Global Wellness Institute's May 2026 research, wellness real estate reached USD 876 billion worldwide in 2025, with the United States the largest single market at USD 254 billion, and it is forecast to reach USD 1.8 trillion by 2030. The GWI defines it as built environments proactively designed, built and operated to support the holistic health of occupants.
+
+That definition is useful because of the words it uses: designed, built and operated. A jungle view, a yoga deck and a smoothie bar are amenities. They are not, on their own, a wellness home.
+
+> A wellness home is measured in air, light, water and sleep, not in the adjectives on the brochure.
+
+## What should a Minneapolis buyer check in a Tulum wellness home?
+
+These are the questions I would ask on any property marketed for wellbeing:
+
+- Air and humidity. Tulum is humid all year. Ask how the home manages moisture and mould: ventilation, dehumidification, air-conditioning maintenance and how the house is protected while you are away for nine months.
+- Water. Ask where the water comes from, how it is filtered and how wastewater is treated. In a karst landscape of cenotes and underground rivers, this is both a health and an environmental question.
+- Sleep and acoustics. Check what surrounds the lot today and what is permitted next door. A quiet jungle street can become a construction site.
+- Light and shade. Good tropical design brings in daylight while keeping heat out. Deep overhangs, cross-ventilation and shaded terraces matter more than glass walls.
+- Movement and outdoor space. Can you walk, cycle or swim from the door? Shared amenities only count if they are maintained and financially sustainable within the community's fees.
+- Operations. Who opens, cools, cleans and stocks the house before you land? A wellness home that arrives stale and humid after a long absence is not one.
+
+## Which Tulum locations suit a Minnesota winter?
+
+Use patterns matter more than the label. Most Twin Cities owners I work with arrive through Cancún. Delta and Sun Country both fly MSP–CUN nonstop, about 4 hours 20 minutes, with roughly six departures a day according to FlightConnections. Tulum is then about 120 km by road. As I covered in an earlier article, Minneapolis was not among the nonstop Tulum routes announced for winter 2026–27.
+
+That makes locations near Federal Highway 307, such as Aldea Zamá, La Veleta and Región 15, practical for frequent winter use, with walkable cafés and services. Communities built around shared wellness amenities are also worth a look. Miraluna PH 335 in Lúum Zamá, a three-bedroom residence where the community includes a yoga palapa, spa, temazcal and trails, is one example of that model. Apply the same due-diligence list to it as to anything else.
+
+## Does sargassum affect a winter stay?
+
+Less in early winter, but no month is guaranteed. Mexico News Daily reported in November that Quintana Roo's 2026 season set a record, with 156,631 tonnes collected according to the state environment ministry (SEMA), nearly double 2025, and it ended about a month later than the year before. Forecasts cited by Travelers Today in August expected little sargassum in November and December but warned arrivals could begin as early as January 2027. If beach days are central to your plan, a property with a pool, a cenote nearby or a less exposed stretch of coast reduces your dependence on the shoreline.
+
+## The bottom line
+
+A Minneapolis winter home in Tulum makes sense when the climate is the reason and the building is the proof. Choose a location that works with a Cancún arrival, a home designed for humidity, water and sleep, and a management plan that keeps it ready while you are in Minnesota. Structure the purchase through a bank trust (fideicomiso) or a Mexican company, and confirm the details with a Mexican notary and your US tax advisor.
+
+If you would like a short list of homes that pass these checks, send me a note through the form on this site.""",
+faq=[("How warm is Tulum in January compared with Minneapolis?","Based on 1991–2020 records, Minneapolis averages a January high of about 24°F and a low of about 8°F. WeatherSpark's climate averages put Tulum's January high at about 83°F and its low at about 62°F."),
+     ("Is there a direct flight from Minneapolis to Tulum this winter?","Minneapolis was not among the nonstop Tulum routes announced for winter 2026–27. Delta and Sun Country fly nonstop from MSP to Cancún, about 4 hours 20 minutes, and Tulum is roughly 120 km by road from there."),
+     ("What is wellness real estate?","The Global Wellness Institute defines it as built environments proactively designed, built and operated to support the holistic health of occupants. It estimates the global market at USD 876 billion in 2025."),
+     ("Is there sargassum in Tulum in winter?","Early winter is usually calmer, but 2026 was a record season and forecasts cited in August 2026 warned arrivals could begin as early as January 2027. Check current beach conditions shortly before travelling.")]),
+
 ]
 
 LISTINGS = [

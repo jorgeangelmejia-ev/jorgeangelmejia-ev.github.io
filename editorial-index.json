@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07",
+  "generated_at": "2026-12-13",
   "owner": {
     "name": "Jorge Ángel Mejía Hernández",
     "title": "Sales Manager and Real Estate Advisor",
@@ -205,6 +205,16 @@
       "summary": "Brain wellness, environmental comfort and the credibility test for luxury real estate in Tulum.",
       "published_at": "2026-11-10",
       "url": "https://jorgeangelmejia-ev.github.io/insights/architecture-for-rest-tulum/",
+      "source": "website",
+      "author": "Jorge Ángel Mejía",
+      "language": "en"
+    },
+    {
+      "title": "Wintering in Tulum from Minneapolis: What Makes a Second Home a Real Wellness Home?",
+      "topic": "Wellness Real Estate",
+      "summary": "Planning a Tulum winter home from Minneapolis? The climate, daylight and flight facts, and how to tell a real wellness home from wellness marketing.",
+      "published_at": "2026-12-13",
+      "url": "https://jorgeangelmejia-ev.github.io/insights/minneapolis-winter-wellness-home-tulum/",
       "source": "website",
       "author": "Jorge Ángel Mejía",
       "language": "en"
