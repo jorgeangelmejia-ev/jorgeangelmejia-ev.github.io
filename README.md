@@ -1,6 +1,6 @@
 # Jorge Ángel Mejía
 
-**Sales Manager and luxury real estate advisor at Engel & Völkers Tulum**
+**Independent luxury real estate advisor in Tulum**
 
 I advise international buyers and sellers considering property in Tulum and Mexico’s Riviera Maya. I have worked in Riviera Maya real estate since 2012, following an earlier career in advertising, media planning, leisure, and hospitality consulting.
 
@@ -8,12 +8,11 @@ My work focuses on branded residences, hospitality-linked real estate, market an
 
 ## Explore
 
-- [Personal website and selected properties](https://jorgeangelmejia-ev.github.io/)
-- [Tulum market intelligence and real estate insights](https://jorgeangelmejia-ev.github.io/#insights)
-- [What to expect from a real estate advisor in Tulum](https://jorgeangelmejia-ev.github.io/insights/what-to-expect-from-a-real-estate-advisor-in-tulum/)
-- [Tulum Q3 2026 Intelligence Report](https://jorgeangelmejia-ev.github.io/insights/tulum-q3-2026-intelligence-report/)
+- [Personal website and selected properties](https://jorgeangelmejia.github.io/jorgeangelmejia-ev.github.io/)
+- [Tulum market intelligence and real estate insights](https://jorgeangelmejia.github.io/jorgeangelmejia-ev.github.io/#insights)
+- [What to expect from a real estate advisor in Tulum](https://jorgeangelmejia.github.io/jorgeangelmejia-ev.github.io/insights/what-to-expect-from-a-real-estate-advisor-in-tulum/)
+- [Tulum Q3 2026 Intelligence Report](https://jorgeangelmejia.github.io/jorgeangelmejia-ev.github.io/insights/tulum-q3-2026-intelligence-report/)
 - [LinkedIn](https://www.linkedin.com/in/jorge1mejia/)
-- [Engel & Völkers Tulum](https://evtulum.com/)
 
 ## Editorial standard
 
